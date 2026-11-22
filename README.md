@@ -17,8 +17,6 @@ Python, no dependencies, 57 tests.
 
 - [bleshark-nano](https://github.com/subnetsmith/bleshark-nano): ESP32-C3 firmware with a BLE
   watchlist, evil-twin flagging and a receive-only deauth detector.
-- [vuln-lab](https://github.com/subnetsmith/vuln-lab): a deliberately vulnerable Flask app and the
-  scanner that finds its bugs.
 - **Homelab:** a Raspberry Pi 4 gateway (nftables, NAT, Pi-hole DNS and DHCP, two access
   points) with rollback-safe firewall changes, plus a rack running self-hosted GitLab,
   Nextcloud and Jellyfin.
