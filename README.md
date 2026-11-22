@@ -1,31 +1,24 @@
-### Hi, I'm YOUR NAME
+## smith
 
-BSc Computer Science (Year 1) at Swansea University. I build defensive security and
-networking tools and run a homelab. Looking for a summer 2027 internship in security or
+BSc Computer Science (Year 1), Swansea University. I build defensive security tools for home
+networks, and run the network I test them on. Open to summer 2027 internships in security or
 networking.
 
-**Portfolio:** https://subnetsmith.github.io · **Contact:** CONTACT_EMAIL
+**Portfolio:** https://subnetsmith.github.io
 
-#### Security & networking
+### Featured: [iot-posture](https://github.com/subnetsmith/iot-posture)
 
-| Project | What it does |
-|---|---|
-| [iot-posture](https://github.com/subnetsmith/iot-posture) | Inventories home-network devices, audits them for IoT weaknesses with a risk score, and alerts on new DNS destinations via Pi-hole. Python, stdlib only. |
-| [vuln-lab](https://github.com/subnetsmith/vuln-lab) | A deliberately vulnerable Flask app and the scanner that finds its bugs. Local targets only. |
-| [seclab-suite](https://github.com/subnetsmith/seclab-suite) | Lab launcher for scanning, discovery, DNS, web and TLS checks, behind a scope allowlist and rate limiter. |
-| [bleshark-nano](https://github.com/subnetsmith/bleshark-nano) | ESP32-C3 firmware: BLE watchlist, evil-twin flagging, receive-only deauth detector. |
-| [USBWatch](https://github.com/subnetsmith/USBWatch) | Alerts on unrecognised USB devices; DeskLock blocks new hardware while you're away. PowerShell. |
+Finds every device on a home network, audits it for common IoT weaknesses (Telnet, FTP,
+plain-HTTP admin pages, anonymous MQTT) with a 0–100 risk score and a plain-English fix, and
+learns each device's normal DNS traffic from Pi-hole so it can alert when that changes.
+Python, no dependencies, 57 tests.
 
-**Homelab:** Raspberry Pi 4 gateway (NAT, DHCP, Pi-hole DNS, dual-band APs, nftables with
-timed-rollback changes), managed PoE+ switch, 10-bay server with self-hosted GitLab,
-Nextcloud, Jellyfin and an NVR.
+### Also
 
-#### Small tools
-
-[whichcrc](https://github.com/mangodistro/whichcrc) ·
-[charspy](https://github.com/mangodistro/charspy) ·
-[gzheat](https://github.com/mangodistro/gzheat) ·
-[bencat](https://github.com/mangodistro/bencat) ·
-[padmap](https://github.com/mangodistro/padmap) ·
-[whittle](https://github.com/mangodistro/whittle) ·
-[more](https://github.com/mangodistro?tab=repositories)
+- [bleshark-nano](https://github.com/subnetsmith/bleshark-nano): ESP32-C3 firmware with a BLE
+  watchlist, evil-twin flagging and a receive-only deauth detector.
+- [vuln-lab](https://github.com/subnetsmith/vuln-lab): a deliberately vulnerable Flask app and the
+  scanner that finds its bugs.
+- **Homelab:** a Raspberry Pi 4 gateway (nftables, NAT, Pi-hole DNS and DHCP, two access
+  points) with rollback-safe firewall changes, plus a rack running self-hosted GitLab,
+  Nextcloud and Jellyfin.
