@@ -4,19 +4,25 @@ BSc Computer Science (Year 1), Swansea University. I build defensive security to
 networks, and run the network I test them on. Open to summer 2027 internships in security or
 networking.
 
-**Portfolio:** https://subnetsmith.github.io
+### Tools
 
-### Featured: [iot-posture](https://github.com/subnetsmith/iot-posture)
+Small command-line checkers for home and small-office networks. Each one has tests, a sample
+to try, and a ready-to-run download on its Releases page.
 
-Finds every device on a home network, audits it for common IoT weaknesses (Telnet, FTP,
-plain-HTTP admin pages, anonymous MQTT) with a 0–100 risk score and a plain-English fix, and
-learns each device's normal DNS traffic from Pi-hole so it can alert when that changes.
-Python, no dependencies, 57 tests.
+| Tool | What it checks | Language |
+| --- | --- | --- |
+| [sshdlint](https://github.com/subnetsmith/sshdlint) | an `sshd_config`: root login, passwords, weak ciphers, lines sshd silently ignores | Rust |
+| [wglint](https://github.com/subnetsmith/wglint) | WireGuard configs: clashing AllowedIPs, bad keys, readable private keys | Rust |
+| [arpdrift](https://github.com/subnetsmith/arpdrift) | two saved ARP tables: router MAC changed, one MAC answering for several IPs | Rust |
+| [nginxlint](https://github.com/subnetsmith/nginxlint) | an nginx config: alias path traversal, old TLS, weak ciphers, dropped security headers | Java |
+| [sshfails](https://github.com/subnetsmith/sshfails) | an SSH auth log: brute-force bursts, and logins that came after many failures | Java |
 
 ### Also
 
-- [bleshark-nano](https://github.com/subnetsmith/bleshark-nano): ESP32-C3 firmware with a BLE
-  watchlist, evil-twin flagging and a receive-only deauth detector.
+- [cardputer-nearby](https://github.com/subnetsmith/cardputer-nearby): beeps when another
+  CardputerZero is close, using anonymous BLE beacons.
+- Open source: a fix for fail2ban's slow jail shutdown
+  ([fail2ban#4289](https://github.com/fail2ban/fail2ban/pull/4289), open).
 - **Homelab:** a Raspberry Pi 4 gateway (nftables, NAT, Pi-hole DNS and DHCP, two access
   points) with rollback-safe firewall changes, plus a rack running self-hosted GitLab,
   Nextcloud and Jellyfin.
