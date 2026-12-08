@@ -1,8 +1,6 @@
 ## smith
 
-BSc Computer Science (Year 1), Swansea University. I build defensive security tools for home
-networks, and run the network I test them on. Open to summer 2027 internships in security or
-networking.
+BSc Computer Science,I build networking tools.
 
 ### Tools
 
@@ -23,6 +21,4 @@ to try, and a ready-to-run download on its Releases page.
   CardputerZero is close, using anonymous BLE beacons.
 - Open source: a fix for fail2ban's slow jail shutdown
   ([fail2ban#4289](https://github.com/fail2ban/fail2ban/pull/4289), open).
-- **Homelab:** a Raspberry Pi 4 gateway (nftables, NAT, Pi-hole DNS and DHCP, two access
-  points) with rollback-safe firewall changes, plus a rack running self-hosted GitLab,
-  Nextcloud and Jellyfin.
+
