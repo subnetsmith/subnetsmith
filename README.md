@@ -25,9 +25,24 @@ to try, and a ready-to-run download on its Releases page.
 | **[nginxlint](https://github.com/subnetsmith/nginxlint)** | an nginx config: alias path traversal, old TLS, weak ciphers, dropped security headers | Java | [![tests](https://github.com/subnetsmith/nginxlint/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/nginxlint/actions/workflows/ci.yml) | [latest](https://github.com/subnetsmith/nginxlint/releases/latest) |
 | **[sshfails](https://github.com/subnetsmith/sshfails)** | an SSH auth log: brute-force bursts, and logins that came after many failures | Java | [![tests](https://github.com/subnetsmith/sshfails/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/sshfails/actions/workflows/ci.yml) | [latest](https://github.com/subnetsmith/sshfails/releases/latest) |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/subnetsmith/sshdlint/raw/main/docs/demo-dark.svg">
+  <img alt="Terminal: sshdlint run on its risky sample config, listing 9 findings" src="https://github.com/subnetsmith/sshdlint/raw/main/docs/demo-light.svg">
+</picture>
+
+<sub>A real run of sshdlint on its sample config. Each tool's README shows its own.</sub>
+
+### How they're built
+
+- **No dependencies.** The Rust tools use only the standard library. The Java tools need only Java 17 or newer.
+- **Tested on every push** with GitHub Actions. The badges above are live.
+- **Ready to run.** The Rust tools have downloads for Windows, Linux and macOS. The Java tools are a single `.jar`.
+
 ### Also
 
 - **[cardputer-nearby](https://github.com/subnetsmith/cardputer-nearby)**: beeps when another
   CardputerZero is close, using anonymous BLE beacons.
+- **[bryce-classic](https://github.com/subnetsmith/bryce-classic)**: runs Bryce 3D and Bryce 4, the 1990s 3D landscape
+  programs, on Windows 10/11 from your own disc. One-step installer and a full-screen scaler, no VM.
 - **Open source**: a fix for fail2ban's slow jail shutdown
   ([fail2ban#4289](https://github.com/fail2ban/fail2ban/pull/4289), open).
