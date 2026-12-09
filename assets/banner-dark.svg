@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="subnetsmith: small checkers for home and small-office networks">
-<rect width="880" height="200" fill="#0d1117"/>
-<rect x="8.5" y="8.5" width="863" height="183" rx="10" fill="#161b22" stroke="#30363d"/>
-<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
-<circle cx="36" cy="32" r="5" fill="#30363d"/><circle cx="54" cy="32" r="5" fill="#30363d"/><circle cx="72" cy="32" r="5" fill="#30363d"/>
-<text x="36" y="92" fill="#3fb950" font-size="34" font-weight="700">$</text>
-<text x="66" y="92" fill="#e6edf3" font-size="34" font-weight="700">subnetsmith<tspan fill="#3fb950">_<animate attributeName="fill-opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></tspan></text>
-<text x="36" y="128" fill="#8b949e" font-size="15">small checkers for home and small-office networks</text>
-<text x="36" y="160" xml:space="preserve" fill="#8b949e" font-size="13"><tspan fill="#3fb950">ok</tspan> sshd_config   <tspan fill="#3fb950">ok</tspan> wg0.conf   <tspan fill="#d29922">!!</tspan> arp: gateway MAC changed</text>
-<line x1="690" y1="100" x2="790" y2="40" stroke="#30363d" stroke-width="2"/><line x1="690" y1="100" x2="830" y2="80" stroke="#30363d" stroke-width="2"/><line x1="690" y1="100" x2="830" y2="122" stroke="#30363d" stroke-width="2"/><line x1="690" y1="100" x2="790" y2="162" stroke="#30363d" stroke-width="2"/><line x1="690" y1="100" x2="600" y2="162" stroke="#30363d" stroke-width="2"/>
-<rect x="676" y="90" width="28" height="20" rx="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
-<circle cx="685" cy="100" r="2" fill="#3fb950"/><circle cx="693" cy="100" r="2" fill="#3fb950"/>
-<circle cx="790" cy="40" r="7" fill="#161b22" stroke="#3fb950" stroke-width="2.5"/><text x="803" y="44" fill="#8b949e" font-size="12">sshd</text><circle cx="830" cy="80" r="7" fill="#161b22" stroke="#3fb950" stroke-width="2.5"/><text x="843" y="84" fill="#8b949e" font-size="12">wg</text><circle cx="830" cy="122" r="7" fill="#161b22" stroke="#d29922" stroke-width="2.5"/><text x="843" y="126" fill="#8b949e" font-size="12">arp</text><circle cx="790" cy="162" r="7" fill="#161b22" stroke="#3fb950" stroke-width="2.5"/><text x="803" y="166" fill="#8b949e" font-size="12">nginx</text><circle cx="600" cy="162" r="7" fill="#161b22" stroke="#3fb950" stroke-width="2.5"/><text x="613" y="166" fill="#8b949e" font-size="12">auth</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="845" height="209" viewBox="0 0 845 209" role="img" aria-label="user@lab: ~">
+<defs><clipPath id="win"><rect width="845" height="209" rx="9"/></clipPath></defs>
+<g clip-path="url(#win)">
+<rect width="845" height="209" fill="#300a24"/>
+<rect width="845" height="36" fill="#2c2c2c"/><line x1="0" y1="36.5" x2="845" y2="36.5" stroke="#1e1e1e"/>
+<text x="422.5" y="23" text-anchor="middle" fill="#dedede" font-family="Ubuntu, Cantarell, 'Segoe UI', sans-serif" font-size="13" font-weight="700">user@lab: ~</text>
+<circle cx="767" cy="18" r="9" fill="#4a4a4a"/><line x1="763" y1="18" x2="771" y2="18" stroke="#dedede" stroke-width="1.4"/><circle cx="795" cy="18" r="9" fill="#4a4a4a"/><rect x="791" y="14" width="8" height="8" fill="none" stroke="#dedede" stroke-width="1.3"/><circle cx="823" cy="18" r="9" fill="#e95420"/><path d="M819.5 14.5 L826.5 21.5 M826.5 14.5 L819.5 21.5" stroke="#ffffff" stroke-width="1.5"/>
+<g font-family="'Ubuntu Mono', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, Consolas, monospace" font-size="13">
+<text x="22" y="72" xml:space="preserve"><tspan fill="#8ae234" font-weight="700">user@lab</tspan><tspan fill="#eeeeec">:</tspan><tspan fill="#729fcf" font-weight="700">~</tspan><tspan fill="#eeeeec">$ </tspan><tspan fill="#eeeeec">cat about.txt</tspan></text>
+<text x="22" y="91" xml:space="preserve"><tspan fill="#eeeeec" font-weight="700">subnetsmith</tspan><tspan fill="#a99aa4">  small command-line checkers for home and small-office networks</tspan></text>
+<text x="22" y="110" xml:space="preserve"></text>
+<text x="22" y="129" xml:space="preserve"><tspan fill="#8ae234" font-weight="700">user@lab</tspan><tspan fill="#eeeeec">:</tspan><tspan fill="#729fcf" font-weight="700">~</tspan><tspan fill="#eeeeec">$ </tspan><tspan fill="#eeeeec">ls tools/</tspan></text>
+<text x="22" y="148" xml:space="preserve"><tspan fill="#8ae234" font-weight="700">sshdlint  wglint  arpdrift  nginxlint  sshfails</tspan></text>
+<text x="22" y="167" xml:space="preserve"></text>
+<text x="22" y="186" xml:space="preserve"><tspan fill="#8ae234" font-weight="700">user@lab</tspan><tspan fill="#eeeeec">:</tspan><tspan fill="#729fcf" font-weight="700">~</tspan><tspan fill="#eeeeec">$ </tspan></text>
+<rect x="116.2" y="173" width="7.8" height="17" fill="#eeeeec"><animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></rect>
 </g>
+</g>
+<rect x="0.5" y="0.5" width="844" height="208" rx="9" fill="none" stroke="#1a0614"/>
 </svg>
