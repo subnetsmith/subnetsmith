@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="subnetsmith: small checkers for home and small-office networks">
+<rect width="880" height="200" fill="#ffffff"/>
+<rect x="8.5" y="8.5" width="863" height="183" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+<circle cx="36" cy="32" r="5" fill="#d0d7de"/><circle cx="54" cy="32" r="5" fill="#d0d7de"/><circle cx="72" cy="32" r="5" fill="#d0d7de"/>
+<text x="36" y="92" fill="#1a7f37" font-size="34" font-weight="700">$</text>
+<text x="66" y="92" fill="#1f2328" font-size="34" font-weight="700">subnetsmith<tspan fill="#1a7f37">_<animate attributeName="fill-opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+<text x="36" y="128" fill="#59636e" font-size="15">small checkers for home and small-office networks</text>
+<text x="36" y="160" xml:space="preserve" fill="#59636e" font-size="13"><tspan fill="#1a7f37">ok</tspan> sshd_config   <tspan fill="#1a7f37">ok</tspan> wg0.conf   <tspan fill="#9a6700">!!</tspan> arp: gateway MAC changed</text>
+<line x1="690" y1="100" x2="790" y2="40" stroke="#d0d7de" stroke-width="2"/><line x1="690" y1="100" x2="830" y2="80" stroke="#d0d7de" stroke-width="2"/><line x1="690" y1="100" x2="830" y2="122" stroke="#d0d7de" stroke-width="2"/><line x1="690" y1="100" x2="790" y2="162" stroke="#d0d7de" stroke-width="2"/><line x1="690" y1="100" x2="600" y2="162" stroke="#d0d7de" stroke-width="2"/>
+<rect x="676" y="90" width="28" height="20" rx="4" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<circle cx="685" cy="100" r="2" fill="#1a7f37"/><circle cx="693" cy="100" r="2" fill="#1a7f37"/>
+<circle cx="790" cy="40" r="7" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2.5"/><text x="803" y="44" fill="#59636e" font-size="12">sshd</text><circle cx="830" cy="80" r="7" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2.5"/><text x="843" y="84" fill="#59636e" font-size="12">wg</text><circle cx="830" cy="122" r="7" fill="#f6f8fa" stroke="#9a6700" stroke-width="2.5"/><text x="843" y="126" fill="#59636e" font-size="12">arp</text><circle cx="790" cy="162" r="7" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2.5"/><text x="803" y="166" fill="#59636e" font-size="12">nginx</text><circle cx="600" cy="162" r="7" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2.5"/><text x="613" y="166" fill="#59636e" font-size="12">auth</text>
+</g>
+</svg>
