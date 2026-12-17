@@ -90,6 +90,23 @@ Reads an SSH auth log: brute-force bursts, and logins that came after many failu
 
 </div>
 
+### Homescar
+
+**[homescar](https://github.com/subnetsmith/homescar)** &nbsp;![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+A desktop music player for your own files that you can wear as a limpet, a tape recorder, an old television or twelve
+other things. It's cut to its own shape and moves with the music. An early version, for Windows and Linux.
+
+<div align="center">
+
+[<img alt="All fifteen Homescar players, including a glowing limpet shell, a tape recorder, an old television, a Walkman and a 90s laptop" src="https://github.com/subnetsmith/homescar/raw/main/docs/looks.png">](https://github.com/subnetsmith/homescar)
+
+<sub>All fifteen players. The bands and records are made up.</sub>
+
+</div>
+
+[![build](https://github.com/subnetsmith/homescar/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/subnetsmith/homescar/actions/workflows/build.yml) &nbsp;[Download](https://github.com/subnetsmith/homescar/releases/latest)
+
 ### Also
 
 - **[cardputer-nearby](https://github.com/subnetsmith/cardputer-nearby)**: beeps when another CardputerZero is close, using anonymous BLE beacons.
