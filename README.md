@@ -99,10 +99,7 @@ other things. It's cut to its own shape and moves with the music. An early versi
 
 <div align="center">
 
-<a href="https://github.com/subnetsmith/homescar"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/homescar-still.webp">
-  <img width="400" alt="Homescar as a limpet shell, glowing orange from inside in time with the music, with its buttons set into the shell and a paper label showing the song" src="assets/homescar.webp">
-</picture></a>
+<a href="https://github.com/subnetsmith/homescar"><img width="400" alt="Homescar as a limpet shell, glowing orange from inside in time with the music, with its buttons set into the shell and a paper label showing the song" src="assets/homescar.webp"></a>
 
 <sub>The limpet, one of fifteen players. Click it to see the rest.</sub>
 
