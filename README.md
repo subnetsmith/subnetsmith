@@ -99,9 +99,12 @@ other things. It's cut to its own shape and moves with the music. An early versi
 
 <div align="center">
 
-[<img alt="All fifteen Homescar players, including a glowing limpet shell, a tape recorder, an old television, a Walkman and a 90s laptop" src="https://github.com/subnetsmith/homescar/raw/main/docs/looks.png">](https://github.com/subnetsmith/homescar)
+<a href="https://github.com/subnetsmith/homescar"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/homescar-still.webp">
+  <img width="400" alt="Homescar as a limpet shell, glowing orange from inside in time with the music, with its buttons set into the shell and a paper label showing the song" src="assets/homescar.webp">
+</picture></a>
 
-<sub>All fifteen players. The bands and records are made up.</sub>
+<sub>The limpet, one of fifteen players. Click it to see the rest.</sub>
 
 </div>
 
